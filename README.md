@@ -1,9 +1,8 @@
-# API CopiFlix
+﻿# API CopiFlix
 
 API REST de catálogo de filmes desenvolvida para o aplicativo **CopiFlix** (Dispositivos Móveis — 2ª unidade, IFPE Garanhuns).
 
 ## Integrantes
-- Rodrigo Souto Viana Lira
 - Felipe Tavares da Costa
 - Pablo Rafael Soares Rocha
 
