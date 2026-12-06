@@ -35,7 +35,7 @@ npm run dev
 - https://github.com/oHeez/apiFilmes
 
 ## API publicada
-- `<PREENCHER: https://seu-servico.onrender.com>`
+- https://apifilmes-jtx7.onrender.com
 > **Nota:** No plano gratuito do Render, a API adormece após inatividade; a primeira requisição pode levar cerca de 50 segundos.
 
 ## Endpoints
